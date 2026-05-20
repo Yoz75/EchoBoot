@@ -1,2 +1,3 @@
 # EchoBoot
-A simple (and spaghetti coded) boot-sector program that lets you to write something like in a console
+<img width="740" height="521" alt="изображение" src="https://github.com/user-attachments/assets/163dac70-8af9-4bca-b721-4e50b91f6c44" />
+
